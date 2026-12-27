@@ -1,0 +1,132 @@
+{
+  "settings": [
+    {
+      "name": "standard",
+      "size": [
+        24,
+        36,
+        4
+      ],
+      "fleet": 0.6,
+      "activation": 4
+    },
+    {
+      "name": "scarce_fleet",
+      "size": [
+        32,
+        48,
+        4
+      ],
+      "fleet": 0.35,
+      "activation": 4
+    },
+    {
+      "name": "costly_activation",
+      "size": [
+        32,
+        48,
+        6
+      ],
+      "fleet": 0.8,
+      "activation": 12
+    },
+    {
+      "name": "priority_targets",
+      "size": [
+        40,
+        60,
+        6
+      ],
+      "fleet": 0.6,
+      "activation": 4
+    }
+  ],
+  "configs": {
+    "joint_price_r0": {
+      "joint": true,
+      "seed_cuts": true,
+      "root_rounds": 0
+    },
+    "joint_price_r2": {
+      "joint": true,
+      "seed_cuts": true,
+      "root_rounds": 2
+    },
+    "joint_price_r4": {
+      "joint": true,
+      "seed_cuts": true,
+      "root_rounds": 4
+    },
+    "joint_price_r6": {
+      "joint": true,
+      "seed_cuts": true,
+      "root_rounds": 6
+    },
+    "joint_price_r10": {
+      "joint": true,
+      "seed_cuts": true,
+      "root_rounds": 10
+    },
+    "joint_plain_r6": {
+      "joint": true,
+      "seed_cuts": false,
+      "root_rounds": 6
+    },
+    "separate_price_r2": {
+      "joint": false,
+      "seed_cuts": true,
+      "root_rounds": 2
+    },
+    "separate_price_r4": {
+      "joint": false,
+      "seed_cuts": true,
+      "root_rounds": 4
+    },
+    "separate_price_r6": {
+      "joint": false,
+      "seed_cuts": true,
+      "root_rounds": 6
+    }
+  },
+  "development_seeds": [
+    8101,
+    8102,
+    8103,
+    8104,
+    8105
+  ],
+  "development_repeats": 2,
+  "validation_seeds": [
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108,
+    9109,
+    9110,
+    9111,
+    9112,
+    9113,
+    9114,
+    9115,
+    9116,
+    9117,
+    9118,
+    9119,
+    9120,
+    9121,
+    9122,
+    9123,
+    9124,
+    9125
+  ],
+  "validation_repeats": 3,
+  "selection": "Lowest mean of per-case median times over all 20 development cases; all runs must solve.",
+  "case_policy": "Unchanged four business settings. First five seeds from the previous 100-case study are development cases. New validation seeds fixed now; no filtering by outcomes.",
+  "comparison": "CPLEX 22.1.1, one thread, same tolerances, same input per method. Include batch-built direct MILP.",
+  "target": "At least 30 percent mean time reduction relative to the fastest baseline; aspirational, not enforced by selecting cases.",
+  "solver_sha256": "cc5067938d47181c9dd57bf4683a00ca8d3bbc572fdfdd2d92da095f71358668"
+}

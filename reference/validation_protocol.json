@@ -1,0 +1,70 @@
+{
+  "selected": "joint_price_r0",
+  "options": {
+    "joint": true,
+    "seed_cuts": true,
+    "root_rounds": 0
+  },
+  "methods": {
+    "direct_original": "direct",
+    "direct_batched": "direct_batched",
+    "ordinary_root6": "ordinary_root6",
+    "previous_primary": "previous",
+    "proposed": {
+      "joint": true,
+      "seed_cuts": true,
+      "root_rounds": 0
+    },
+    "without_price_cuts": {
+      "joint": true,
+      "seed_cuts": false,
+      "root_rounds": 0
+    },
+    "separate_oracles": {
+      "joint": false,
+      "seed_cuts": true,
+      "root_rounds": 0
+    }
+  },
+  "development_means": {
+    "joint_price_r0": 0.11841769749298692,
+    "joint_price_r2": 0.1424185200012289,
+    "joint_price_r4": 0.1470018949941732,
+    "joint_price_r6": 0.13432289502816275,
+    "joint_price_r10": 0.1413622849737294,
+    "joint_plain_r6": 0.12175557498121634,
+    "separate_price_r2": 0.2853089349810034,
+    "separate_price_r4": 0.27638181498041375,
+    "separate_price_r6": 0.27885453251656145
+  },
+  "seeds": [
+    9101,
+    9102,
+    9103,
+    9104,
+    9105,
+    9106,
+    9107,
+    9108,
+    9109,
+    9110,
+    9111,
+    9112,
+    9113,
+    9114,
+    9115,
+    9116,
+    9117,
+    9118,
+    9119,
+    9120,
+    9121,
+    9122,
+    9123,
+    9124,
+    9125
+  ],
+  "repeats": 3,
+  "all_cases_included": true,
+  "solver_sha256": "cc5067938d47181c9dd57bf4683a00ca8d3bbc572fdfdd2d92da095f71358668"
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+benchmark/*.json*
+benchmark/*.csv
+benchmark/*_instances/
+outputs/
